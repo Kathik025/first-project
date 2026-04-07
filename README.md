@@ -1,2 +1,10 @@
-# first-project
-Learning coding and building projects
+# Karthik
+
+I’m learning coding and building real-world projects.
+
+## Goals
+- Learn programming
+- Build useful apps
+- Improve problem-solving
+
+More projects coming soon.
